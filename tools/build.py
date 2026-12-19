@@ -2,7 +2,7 @@
 import base64, hashlib, subprocess, sys, tempfile
 from pathlib import Path
 root = Path(__file__).resolve().parent.parent
-logo = (root / "assets" / "logo.png").read_bytes()
+logo = (root / "assets" / "logo2.png").read_bytes()
 src = (root / "src" / "KeySystem.luau").read_text()
 shadow = (root / "assets" / "shadow.png").read_bytes()
 src = src.replace("@@SHADOW@@", base64.b64encode(shadow).decode()).replace("@@SHADOWVER@@", hashlib.sha1(shadow).hexdigest()[:8])
